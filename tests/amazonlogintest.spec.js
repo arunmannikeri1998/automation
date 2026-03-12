@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test } from '@playwright/test';
 
 test('test', async ({ page }) => {
   await page.goto('https://www.amazon.com/');
@@ -11,9 +11,9 @@ test('test', async ({ page }) => {
   const page1 = await page1Promise;
 });
 
-import { test, expect } from '@playwright/test';
 
-test('test', async ({ page }) => {
+
+test('test11', async ({ page }) => {
   await page.goto('https://www.amazon.com/');
   await page.getByRole('button', { name: 'Continue shopping' }).click();
   await page.getByRole('searchbox', { name: 'Search Amazon' }).click();
